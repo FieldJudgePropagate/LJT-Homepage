@@ -13,15 +13,15 @@ My research interests include LLM reasoning and reinforcement learning, hallucin
 
 ## Education
 
-* **Ph.D. in Computer Science**, Hong Kong University of Science and Technology (HKUST), 2024&ndash;Present
-* **B.Eng.**, Shanghai Jiao Tong University (SJTU), 2020&ndash;2024
+* **Ph.D. in Computer Science**, Hong Kong University of Science and Technology (HKUST), 2024–Present
+* **B.Eng.**, Shanghai Jiao Tong University (SJTU), 2020–2024
 * Awarded the **Zhiyuan Honor Scholarship** at Shanghai Jiao Tong University.
 
 ## Research Experience
 
-* **Research Intern**, MINIMAX (February 2025 &ndash; Present)
-* **Research Intern**, Tencent WXG (June 2024 &ndash; September 2024). Advised by Zifei Shan.
-* **Research Intern**, Shanghai AI Lab (June 2023 &ndash; December 2023). Advised by Prof. Yu Cheng.
+* **Research Intern**, MINIMAX (February 2025 – Present)
+* **Research Intern**, Tencent WXG (June 2024 – September 2024). Advised by Zifei Shan.
+* **Research Intern**, Shanghai AI Lab (June 2023 – December 2023). Advised by Prof. Yu Cheng.
 
 ## Research Interests & Skills
 
@@ -35,22 +35,22 @@ My research interests include LLM reasoning and reinforcement learning, hallucin
 
 ## Publications
 
-(* indicates first author)
+(* indicates first author; **bold** highlights Junteng Liu)
 
 **2025**
 
-* \***Junteng Liu*** et al. &ldquo;SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond.&rdquo; arXiv preprint, 2025.
-* \***Junteng Liu*** et al. &ldquo;On the Perception Bottleneck of VLMs for Chart Understanding.&rdquo; arXiv preprint, 2025.
+* \***Junteng Liu*** et al. “SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond.” arXiv preprint, 2025.
+* \***Junteng Liu*** et al. “On the Perception Bottleneck of VLMs for Chart Understanding.” arXiv preprint, 2025.
 
 **2024**
 
-* \***Junteng Liu***, Shiqi Chen, Yu Cheng, and Junxian He. &ldquo;On the Universal Truthfulness Hyperplane Inside LLMs.&rdquo; EMNLP 2024.
-* Shiqi Chen, Miao Xiong, \***Junteng Liu***, Zhengxuan Wu, Teng Xiao, Siyang Gao, and Junxian He. &ldquo;In-Context Sharpness as Alerts: An Inner Representation Perspective for Hallucination Mitigation.&rdquo; ICML 2024.
+* \***Junteng Liu***, Shiqi Chen, Yu Cheng, and Junxian He. “On the Universal Truthfulness Hyperplane Inside LLMs.” EMNLP 2024.
+* Shiqi Chen, Miao Xiong, \***Junteng Liu***, Zhengxuan Wu, Teng Xiao, Siyang Gao, and Junxian He. “In-Context Sharpness as Alerts: An Inner Representation Perspective for Hallucination Mitigation.” ICML 2024.
 
 **2023**
 
-* Yuzhen Huang, Yuzhuo Bai, Zhihao Zhu, Junlei Zhang, Jinghan Zhang, Tangjun Su, \***Junteng Liu***, Chuancheng Lv, Yikai Zhang, Jiayi Lei, Yao Fu, Maosong Sun, and Junxian He. &ldquo;C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models.&rdquo; NeurIPS 2023.
-* Jinghan Zhang, Shiqi Chen, \***Junteng Liu***, and Junxian He. &ldquo;Composing Parameter-Efficient Modules with Arithmetic Operations.&rdquo; NeurIPS 2023.
+* Yuzhen Huang, Yuzhuo Bai, Zhihao Zhu, Junlei Zhang, Jinghan Zhang, Tangjun Su, \***Junteng Liu***, Chuancheng Lv, Yikai Zhang, Jiayi Lei, Yao Fu, Maosong Sun, and Junxian He. “C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models.” NeurIPS 2023.
+* Jinghan Zhang, Shiqi Chen, \***Junteng Liu***, and Junxian He. “Composing Parameter-Efficient Modules with Arithmetic Operations.” NeurIPS 2023.
 
 ## Contact
 
