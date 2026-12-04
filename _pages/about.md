@@ -35,22 +35,22 @@ My research interests include LLM reasoning and reinforcement learning, hallucin
 
 ## Publications
 
-(* indicates first author; **bold** highlights Junteng Liu)
-
 **2025**
 
-* \***Junteng Liu*** et al. “SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond.” arXiv preprint, 2025.
-* \***Junteng Liu*** et al. “On the Perception Bottleneck of VLMs for Chart Understanding.” arXiv preprint, 2025.
+* **Junteng Liu** et al. “SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond.” arXiv preprint, 2025.
+* **Junteng Liu** et al. “On the Perception Bottleneck of VLMs for Chart Understanding.” arXiv preprint, 2025.
 
 **2024**
 
-* \***Junteng Liu***, Shiqi Chen, Yu Cheng, and Junxian He. “On the Universal Truthfulness Hyperplane Inside LLMs.” EMNLP 2024.
-* Shiqi Chen, Miao Xiong, \***Junteng Liu***, Zhengxuan Wu, Teng Xiao, Siyang Gao, and Junxian He. “In-Context Sharpness as Alerts: An Inner Representation Perspective for Hallucination Mitigation.” ICML 2024.
+* **Junteng Liu**, Shiqi Chen, Yu Cheng, and Junxian He. “On the Universal Truthfulness Hyperplane Inside LLMs.” EMNLP 2024.
+* Shiqi Chen, Miao Xiong, **Junteng Liu**, Zhengxuan Wu, Teng Xiao, Siyang Gao, and Junxian He. “In-Context Sharpness as Alerts: An Inner Representation Perspective for Hallucination Mitigation.” ICML 2024.
 
 **2023**
 
-* Yuzhen Huang, Yuzhuo Bai, Zhihao Zhu, Junlei Zhang, Jinghan Zhang, Tangjun Su, \***Junteng Liu***, Chuancheng Lv, Yikai Zhang, Jiayi Lei, Yao Fu, Maosong Sun, and Junxian He. “C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models.” NeurIPS 2023.
-* Jinghan Zhang, Shiqi Chen, \***Junteng Liu***, and Junxian He. “Composing Parameter-Efficient Modules with Arithmetic Operations.” NeurIPS 2023.
+* Yuzhen Huang, Yuzhuo Bai, Zhihao Zhu, Junlei Zhang, Jinghan Zhang, Tangjun Su, **Junteng Liu**, Chuancheng Lv, Yikai Zhang, Jiayi Lei, Yao Fu, Maosong Sun, and Junxian He. “C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models.” NeurIPS 2023.
+* Jinghan Zhang, Shiqi Chen, **Junteng Liu**, and Junxian He. “Composing Parameter-Efficient Modules with Arithmetic Operations.” NeurIPS 2023.
+
+A complete, up-to-date list is available on the [Publications](/publications/) page and [Google Scholar](https://scholar.google.com/citations?hl=en&user=tbK9jl4AAAAJ&view_op=list_works&sortby=pubdate).
 
 ## Contact
 
